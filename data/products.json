@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Leather Bag",
+    "price": "75",
+    "category": "Women",
+    "image": "https://mh332.github.io/Harkous_shop/images/bag1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Men’s Sneakers",
+    "price": "60",
+    "category": "Men",
+    "image": "https://mh332.github.io/Harkous_shop/images/shoe1.jpg"
+  }
+]
